@@ -1,0 +1,12 @@
+URL: https://24b032032.freedev.app
+Commit: v1.0
+Test credentials: not required
+Known limitations:
+- Previous high school and a detailed subject list are not published
+- Kazakh and Russian text drafted by Claude, reviewed only by the student
+- The only second-person test (T-19) consisted of screenshots; it found an old hosted build, fixed and re-checked in T-20
+- No teacher supervision checkpoints held
+- Fallback text without JavaScript is English only
+- Automated tests ran only in Chromium
+- Free hosting may show a browser-check page or ads
+- No custom domain
