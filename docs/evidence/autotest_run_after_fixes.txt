@@ -1,0 +1,17 @@
+T-01 PASS | h1='Привет, я Кайнар' html lang=ru title='Кайнар Сулейман | Личный сайт'
+T-02 PASS | h1='Сәлем, мен Қайнармын' html lang=kk title='Қайнар Сүлейман | Жеке сайт'
+T-03 PASS | h1='Hi, I am Kainar' html lang=en title='Kainar Suleiman | Personal Website'
+T-04 PASS | en has KBTU+Information Systems; ru has КБТУ+Информационные системы
+T-05 PASS | scrollWidth=375 at viewport 375 (checked after each language)
+T-06 PASS | nav hidden before tap=True, visible after tap=True
+T-07 PASS | href=https://www.instagram.com/kainarsuleiman rel=noopener noreferrer
+T-08 PASS | privacy section present; phone-like pattern=False
+T-09 PASS | nav closed after Esc=True, focused element data-testid=menu
+T-10 PASS | contrast dark=7.80:1 light=5.13:1 (min 4.5)
+T-11 PASS | images without alt=0; viewport/charset meta present=True
+T-12 PASS | non-local http:// requests=[]; total requests=5
+T-13 PASS | console errors=[]; responses>=400=[]
+T-14 PASS | keys(en)=36; missing in ru/kk=[[], []]
+T-15 PASS | data-section blocks: ['intro', 'education', 'subjects', 'activities', 'projects', 'plans', 'contact', 'privacy']
+T-18 PASS | menu button text per language=[('kk', 'Мәзір'), ('ru', 'Меню'), ('en', 'Menu')]
+TOTAL 16 / 16

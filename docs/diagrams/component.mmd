@@ -1,0 +1,17 @@
+flowchart LR
+  subgraph Browser
+    H[index.html structure and English fallback]
+    C[css/style.css presentation]
+    T[js/translations.js kk ru en dictionary]
+    L[js/i18n.js switching, menu, memory]
+    G[img/avatar.svg]
+    S[(localStorage)]
+  end
+  H --> C
+  H --> G
+  H --> T
+  H --> L
+  L --> T
+  L --> S
+  L --> H
+  Host[InfinityFree static hosting, HTTPS] --> H

@@ -1,0 +1,10 @@
+Run 1 (2026-12-06), before the fix. Script: Playwright, viewport 375x800, click each language button, print menu button text and aria-label.
+kk menu text= 'Menu' aria-label= Мәзір
+ru menu text= 'Menu' aria-label= Меню
+en menu text= 'Menu' aria-label= Menu
+Result: FAIL. Visible text of the menu button stays 'Menu' in Russian and Kazakh.
+Run 2, after the fix (data-i18n="menu" on the button):
+kk menu text= 'Мәзір' aria-label= None
+ru menu text= 'Меню' aria-label= None
+en menu text= 'Menu' aria-label= None
+Result: PASS.

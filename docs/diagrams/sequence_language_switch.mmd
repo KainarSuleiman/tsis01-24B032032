@@ -1,0 +1,14 @@
+sequenceDiagram
+  actor V as Visitor
+  participant B as Browser page
+  participant I as i18n.js
+  participant T as translations.js
+  participant S as localStorage
+  V->>B: Click lang-ru
+  B->>I: click event (data-lang=ru)
+  I->>T: read TRANSLATIONS.ru
+  T-->>I: dictionary
+  I->>B: set text of every data-i18n element
+  I->>B: set html lang=ru, title, meta description
+  I->>B: set aria-pressed on language buttons
+  I->>S: save lang=ru (try/catch)
